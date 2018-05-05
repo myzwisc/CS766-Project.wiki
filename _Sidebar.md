@@ -5,8 +5,8 @@
 
 [[Related Work]]
 
-[[Interfaces]]
+[[Faster RCNN]]
 
-[[XML specification]]
+[[SSD]]
 
 [[Test_create tool]]
