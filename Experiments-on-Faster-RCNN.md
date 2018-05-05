@@ -2,9 +2,8 @@ Our dataset for Faster RCNN contains 360 images of humans, which has three diffe
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/data.png)
 
-Model: Faster RCNN (detect and recognize face)
-Training: NVIDIA GTX1060, 14 hours
-Result: 7 FPS, 71% mAP (3 classes)
+We trained our faster-RCNN model from scratch on a NVIDIA GTX1060 GPU. After training for 14 hours , the total loss of this model is as the Figure 2 shows. Then we tested our model on a video. The test running speed is 7 FPS ( processing 417 frames in 59 seconds) on NVIDIA GTX1060 GPU. The result is as Figure 3 shows. And the whole result is here.
+
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/ExpRCNN.png)
 
