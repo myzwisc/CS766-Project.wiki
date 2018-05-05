@@ -1,4 +1,4 @@
-                                                     References
+                                                   **References**
 
 [1] Bogdan Alexe, Thomas Deselaers, and Vittorio Ferrari. Measuring the ob- jectness of image windows. IEEE transactions on pattern analysis and ma- chine intelligence, 34(11):2189–2202, 2012.
 
