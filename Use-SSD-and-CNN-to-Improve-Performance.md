@@ -17,3 +17,7 @@ Valid Accuracy: 82%
 Test Accuracy: 82%
 
 Speed: 110 faces /0.2s
+
+Some example images are shown below.
+
+![](https://github.com/myzwisc/CS766-Project/blob/master/data2.png)
