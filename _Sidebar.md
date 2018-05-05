@@ -1,5 +1,5 @@
 # Overview
-[[Quick start]]
+[[Welcome to CS766 Project!]]
 
 [[Browser benefits]]
 
