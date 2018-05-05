@@ -3,7 +3,7 @@
 
 [[Introduction and Problem Description]]
 
-[[Features]]
+[[Related Work]]
 
 [[Examples]]
 
