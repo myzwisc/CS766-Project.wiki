@@ -2,7 +2,7 @@ We combine SSD and CNN to achieve improvement compared to Faster RCNN. Basically
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/CNN.png)
 
-The dataset is till human images, but is a little different. Now our training set contains 428 images, and we use 55 images for validation. The last 55 images are used for testing. The total number of classes is 42 instead of 3, so the task is in general much more difficult than the previous one. Some images examples are shown below.
+The dataset is till human images, but is a little different. Now our training set contains 428 images, and we use 55 images for validation. The last 55 images are used for testing. The total number of classes is 42 instead of 3, so the task is in general much more difficult than the previous one. Some image examples are shown below.
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/data2.png)
 
