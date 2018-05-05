@@ -4,5 +4,8 @@ Face detection and recognition is seeing wider use in practice, especially in so
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/app1.png)
 
+![](https://github.com/myzwisc/CS766-Project/blob/master/app2.png)
+
+![](https://github.com/myzwisc/CS766-Project/blob/master/app3.png)
 
 [1] Karen Simonyan and Andrew Zisserman. Very deep convolutional networks for large-scale image recognition. arXiv preprint arXiv:1409.1556, 2014.
