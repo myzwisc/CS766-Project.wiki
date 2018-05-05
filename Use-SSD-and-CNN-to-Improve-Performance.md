@@ -9,3 +9,6 @@ The dataset is till human images, but is a little different. Now our training se
 The experimental results is as follows. On validation set and test set, we achieve 82% classification accuracy. The processing speed of our system is 110 faces/0.2s, which is much faster than simply using Faster RCNN.
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/expSSD_CNN.png)
+
+We conclude that our method is fast enough in doing real-time detection, can handle more difficult classification tasks, and also is often more accurate. The drawbacks, however, is that our method not an end-to-end model, and is hard to detect small objects.
+
