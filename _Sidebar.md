@@ -7,6 +7,6 @@
 
 [[Faster RCNN]]
 
-[[SSD]]
+[[Single Shot Multibox Detector]]
 
 [[Test_create tool]]
