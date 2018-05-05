@@ -1,5 +1,5 @@
 # Overview
-[[Welcome to CS766 Project!]]
+[[Welcome to CS766 Project Webpage!]]
 
 [[Browser benefits]]
 
