@@ -10,5 +10,6 @@ The experimental results is as follows. On validation set and test set, we achie
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/expSSD_CNN.png)
 
-We conclude that our method is fast enough in doing real-time detection, can handle more difficult classification tasks, and also is often more accurate. The drawbacks, however, is that our method not an end-to-end model, and is hard to detect small objects.
+The experiment on the video is in the following link: https://www.youtube.com/watch?v=6Ost1_BSwAk
 
+We conclude that our method is fast enough in doing real-time detection, can handle more difficult classification tasks, and also is often more accurate. The drawbacks, however, is that our method not an end-to-end model, and is hard to detect small objects.
