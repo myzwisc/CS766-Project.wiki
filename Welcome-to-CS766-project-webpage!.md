@@ -1,5 +1,5 @@
 ### Face Detection and Recognition by CNNs
 
-Yiwu Zhong, Xingjian Zhen, Yuzhe Ma
+**Yiwu Zhong, Xingjian Zhen, Yuzhe Ma**
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/cv.jpg)
