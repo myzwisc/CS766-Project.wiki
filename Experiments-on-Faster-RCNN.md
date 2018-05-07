@@ -2,7 +2,7 @@ Our dataset for Faster RCNN contains 360 images of humans, which has three diffe
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/data.png)
 
-We trained our faster-RCNN model from scratch on a NVIDIA GTX1060 GPU. After training for 14 hours , the total loss of this model is as the following figure shows. Then we tested our model on a video. The test running speed is 7 FPS ( processing 417 frames in 59 seconds) on NVIDIA GTX1060 GPU. The result is as Figure 3 shows. A screenshot of our result is as follows. Also see https://www.youtube.com/watch?v=6Ost1_BSwAk for the video result.
+We trained our faster-RCNN model from scratch on a NVIDIA GTX1060 GPU. After training for 14 hours , the total loss of this model is as the following figure shows. Then we tested our model on a video. The test running speed is 7 FPS ( processing 417 frames in 59 seconds) on NVIDIA GTX1060 GPU. The result is as Figure 3 shows. Also see https://www.youtube.com/watch?v=6Ost1_BSwAk for the video result.
 
 ![](https://github.com/myzwisc/CS766-Project/blob/master/ExpRCNN.png)
 
