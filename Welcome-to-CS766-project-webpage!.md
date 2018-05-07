@@ -1,4 +1,4 @@
-### Face Detection and Recognition by CNNs
+# Face Detection and Recognition by CNNs
 
 **Yiwu Zhong, Xingjian Zhen, Yuzhe Ma**
 
