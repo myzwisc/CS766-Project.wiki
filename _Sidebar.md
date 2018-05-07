@@ -13,4 +13,4 @@
 
 [[Use SSD and CNN to Improve Performance]]
 
-[[Where to find our code]]
+[[Where to Find the Code]]
